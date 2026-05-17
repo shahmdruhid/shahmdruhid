@@ -8,7 +8,8 @@ Building reliable infrastructure for modern hosting and cloud environments.
 
 <br>
 
-<a href="https://shahmdruhid.com/">Website</a> • <a href="https://www.linkedin.com/in/shah-md-redoan-ruhid/">LinkedIn</a>
+<a href="https://shahmdruhid.com/">Website</a> • 
+<a href="https://www.linkedin.com/in/shah-md-redoan-ruhid/">LinkedIn</a>
 
 </div>
 
@@ -69,40 +70,80 @@ Building reliable infrastructure for modern hosting and cloud environments.
 
 ---
 
-# Current Focus
-
-* Virtualization Infrastructure
-* Cloud Deployments
-* Hosting Platforms
-* Infrastructure Automation
-* Monitoring Systems
-* Production Environment Optimization
-
----
-
 # Technologies & Tools
 
 <div align="center">
 
 <br>
 
-<img src="https://skillicons.dev/icons?i=linux,ubuntu,aws,bash,docker,kubernetes,mysql,github,vscode" />
+<a href="https://www.linux.org/">
+<img src="https://skillicons.dev/icons?i=linux" />
+</a>
+
+<a href="https://ubuntu.com/">
+<img src="https://skillicons.dev/icons?i=ubuntu" />
+</a>
+
+<a href="https://aws.amazon.com/">
+<img src="https://skillicons.dev/icons?i=aws" />
+</a>
+
+<a href="https://www.gnu.org/software/bash/">
+<img src="https://skillicons.dev/icons?i=bash" />
+</a>
+
+<a href="https://www.docker.com/">
+<img src="https://skillicons.dev/icons?i=docker" />
+</a>
+
+<a href="https://kubernetes.io/">
+<img src="https://skillicons.dev/icons?i=kubernetes" />
+</a>
+
+<a href="https://www.mysql.com/">
+<img src="https://skillicons.dev/icons?i=mysql" />
+</a>
+
+<a href="https://github.com/">
+<img src="https://skillicons.dev/icons?i=github" />
+</a>
+
+<a href="https://code.visualstudio.com/">
+<img src="https://skillicons.dev/icons?i=vscode" />
+</a>
 
 <br><br>
 
+<a href="https://www.proxmox.com/">
 <img src="https://img.shields.io/badge/Proxmox-E57000?style=for-the-badge&logo=proxmox&logoColor=white" />
+</a>
+
+<a href="https://www.linux-kvm.org/">
 <img src="https://img.shields.io/badge/KVM-326CE5?style=for-the-badge&logo=linux&logoColor=white" />
+</a>
+
+<a href="https://linuxcontainers.org/lxc/introduction/">
 <img src="https://img.shields.io/badge/LXC-333333?style=for-the-badge&logo=linuxcontainers&logoColor=white" />
+</a>
+
+<a href="https://www.cpanel.net/">
 <img src="https://img.shields.io/badge/cPanel-FF6C2C?style=for-the-badge&logo=cpanel&logoColor=white" />
+</a>
+
+<a href="https://www.litespeedtech.com/">
 <img src="https://img.shields.io/badge/LiteSpeed-00A36C?style=for-the-badge&logo=litespeed&logoColor=white" />
+</a>
+
+<a href="https://httpd.apache.org/">
 <img src="https://img.shields.io/badge/Apache-D22128?style=for-the-badge&logo=apache&logoColor=white" />
+</a>
+
+<a href="https://mariadb.org/">
 <img src="https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white" />
+</a>
+
+<a href="https://github.com/louislam/uptime-kuma">
 <img src="https://img.shields.io/badge/Uptime%20Kuma-5CDD8B?style=for-the-badge&logo=uptimekuma&logoColor=black" />
-
-</div>
-
----
-
-<div align="center">
+</a>
 
 </div>
