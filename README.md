@@ -8,7 +8,7 @@ Building reliable infrastructure for modern hosting and cloud environments.
 
 <br>
 
-[Website](https://shahmdruhid.com/) • [LinkedIn](https://www.linkedin.com/in/shah-md-redoan-ruhid/)
+<a href="https://shahmdruhid.com/">Website</a> • <a href="https://www.linkedin.com/in/shah-md-redoan-ruhid/">LinkedIn</a>
 
 </div>
 
@@ -82,12 +82,27 @@ Building reliable infrastructure for modern hosting and cloud environments.
 
 # Technologies & Tools
 
-```text
-Linux • Proxmox • KVM • LXC • AWS
-cPanel • LiteSpeed • Apache • MariaDB
-Uptime Kuma • Docker • Kubernetes • Bash • Open-source
-```
+<div align="center">
+
+<br>
+
+<img src="https://skillicons.dev/icons?i=linux,ubuntu,aws,bash,docker,kubernetes,mysql,github,vscode" />
+
+<br><br>
+
+<img src="https://img.shields.io/badge/Proxmox-E57000?style=for-the-badge&logo=proxmox&logoColor=white" />
+<img src="https://img.shields.io/badge/KVM-326CE5?style=for-the-badge&logo=linux&logoColor=white" />
+<img src="https://img.shields.io/badge/LXC-333333?style=for-the-badge&logo=linuxcontainers&logoColor=white" />
+<img src="https://img.shields.io/badge/cPanel-FF6C2C?style=for-the-badge&logo=cpanel&logoColor=white" />
+<img src="https://img.shields.io/badge/LiteSpeed-00A36C?style=for-the-badge&logo=litespeed&logoColor=white" />
+<img src="https://img.shields.io/badge/Apache-D22128?style=for-the-badge&logo=apache&logoColor=white" />
+<img src="https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white" />
+<img src="https://img.shields.io/badge/Uptime%20Kuma-5CDD8B?style=for-the-badge&logo=uptimekuma&logoColor=black" />
+
+</div>
 
 ---
+
+<div align="center">
 
 </div>
