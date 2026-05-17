@@ -141,7 +141,7 @@ Building reliable infrastructure for modern hosting and cloud environments.
 <img src="https://img.shields.io/badge/IPMI-666666?style=for-the-badge" />
 </a>
 
-<a href="https://www.dell.com/support/kbdoc/en-us/000132364/what-is-idrac">
+<a href="[https://www.dell.com/support/kbdoc/en-us/000132364/what-is-idrac](https://www.dell.com/en-us/lp/dt/open-manage-idrac)">
 <img src="https://img.shields.io/badge/iDRAC-007DB8?style=for-the-badge" />
 </a>
 
