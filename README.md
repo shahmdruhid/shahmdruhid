@@ -9,7 +9,8 @@ Building reliable infrastructure for modern hosting and cloud environments.
 <br>
 
 <a href="https://shahmdruhid.com/">Website</a> • 
-<a href="https://www.linkedin.com/in/shah-md-redoan-ruhid/">LinkedIn</a>
+<a href="https://www.linkedin.com/in/shah-md-redoan-ruhid/">LinkedIn</a> • 
+<a href="shahmdruhid@gmail.com">Email</a>
 
 </div>
 
@@ -40,6 +41,7 @@ Building reliable infrastructure for modern hosting and cloud environments.
 * Apache HTTP Server
 * DNS & Email Infrastructure
 * VPS & Dedicated Server Management
+* Cloudflare (DNS & CDN)
 
 ## Monitoring & Operations
 
@@ -100,18 +102,6 @@ Building reliable infrastructure for modern hosting and cloud environments.
 <img src="https://skillicons.dev/icons?i=kubernetes" />
 </a>
 
-<a href="https://www.mysql.com/">
-<img src="https://skillicons.dev/icons?i=mysql" />
-</a>
-
-<a href="https://github.com/">
-<img src="https://skillicons.dev/icons?i=github" />
-</a>
-
-<a href="https://code.visualstudio.com/">
-<img src="https://skillicons.dev/icons?i=vscode" />
-</a>
-
 <br><br>
 
 <a href="https://www.proxmox.com/">
@@ -138,8 +128,20 @@ Building reliable infrastructure for modern hosting and cloud environments.
 <img src="https://img.shields.io/badge/Apache-D22128?style=for-the-badge&logo=apache&logoColor=white" />
 </a>
 
+<a href="https://nginx.org/">
+<img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" />
+</a>
+
 <a href="https://mariadb.org/">
 <img src="https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white" />
+</a>
+
+<a href="https://prometheus.io/">
+<img src="https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white" />
+</a>
+
+<a href="https://grafana.com/">
+<img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white" />
 </a>
 
 <a href="https://github.com/louislam/uptime-kuma">
@@ -147,3 +149,14 @@ Building reliable infrastructure for modern hosting and cloud environments.
 </a>
 
 </div>
+
+---
+
+# Current Focus
+
+* Virtualization Infrastructure
+* Cloud Deployments
+* Hosting Platforms
+* Infrastructure Automation
+* Monitoring Systems
+* Production Environment Optimization
