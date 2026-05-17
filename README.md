@@ -10,7 +10,7 @@ Building reliable infrastructure for modern hosting and cloud environments.
 
 <a href="https://shahmdruhid.com/">Website</a> • 
 <a href="https://www.linkedin.com/in/shah-md-redoan-ruhid/">LinkedIn</a> • 
-<a href="shahmdruhid@gmail.com">Email</a>
+<a href="mailto:shahmdruhid@gmail.com">Email</a>
 
 </div>
 
@@ -41,7 +41,6 @@ Building reliable infrastructure for modern hosting and cloud environments.
 * Apache HTTP Server
 * DNS & Email Infrastructure
 * VPS & Dedicated Server Management
-* Cloudflare (DNS & CDN)
 
 ## Monitoring & Operations
 
@@ -78,32 +77,6 @@ Building reliable infrastructure for modern hosting and cloud environments.
 
 <br>
 
-<a href="https://www.linux.org/">
-<img src="https://skillicons.dev/icons?i=linux" />
-</a>
-
-<a href="https://ubuntu.com/">
-<img src="https://skillicons.dev/icons?i=ubuntu" />
-</a>
-
-<a href="https://aws.amazon.com/">
-<img src="https://skillicons.dev/icons?i=aws" />
-</a>
-
-<a href="https://www.gnu.org/software/bash/">
-<img src="https://skillicons.dev/icons?i=bash" />
-</a>
-
-<a href="https://www.docker.com/">
-<img src="https://skillicons.dev/icons?i=docker" />
-</a>
-
-<a href="https://kubernetes.io/">
-<img src="https://skillicons.dev/icons?i=kubernetes" />
-</a>
-
-<br><br>
-
 <a href="https://www.proxmox.com/">
 <img src="https://img.shields.io/badge/Proxmox-E57000?style=for-the-badge&logo=proxmox&logoColor=white" />
 </a>
@@ -112,45 +85,67 @@ Building reliable infrastructure for modern hosting and cloud environments.
 <img src="https://img.shields.io/badge/KVM-326CE5?style=for-the-badge&logo=linux&logoColor=white" />
 </a>
 
-<a href="https://linuxcontainers.org/lxc/introduction/">
+<a href="https://linuxcontainers.org/lxc/">
 <img src="https://img.shields.io/badge/LXC-333333?style=for-the-badge&logo=linuxcontainers&logoColor=white" />
 </a>
 
-<a href="https://www.cpanel.net/">
-<img src="https://img.shields.io/badge/cPanel-FF6C2C?style=for-the-badge&logo=cpanel&logoColor=white" />
+<a href="https://www.virtualizor.com/">
+<img src="https://img.shields.io/badge/Virtualizor-FF6C2C?style=for-the-badge" />
 </a>
 
-<a href="https://www.litespeedtech.com/">
-<img src="https://img.shields.io/badge/LiteSpeed-00A36C?style=for-the-badge&logo=litespeed&logoColor=white" />
+<a href="https://aws.amazon.com/">
+<img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" />
 </a>
 
-<a href="https://httpd.apache.org/">
-<img src="https://img.shields.io/badge/Apache-D22128?style=for-the-badge&logo=apache&logoColor=white" />
+<a href="https://www.ovhcloud.com/">
+<img src="https://img.shields.io/badge/OVH-123F6D?style=for-the-badge" />
 </a>
 
-<a href="https://nginx.org/">
-<img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" />
+<a href="https://www.hetzner.com/">
+<img src="https://img.shields.io/badge/Hetzner-D50C2D?style=for-the-badge" />
 </a>
 
-<a href="https://mariadb.org/">
-<img src="https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white" />
+<a href="https://www.docker.com/">
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
 </a>
 
-<a href="https://prometheus.io/">
-<img src="https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white" />
+<a href="https://kubernetes.io/">
+<img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" />
 </a>
 
-<a href="https://grafana.com/">
-<img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white" />
+<a href="https://coolify.io/">
+<img src="https://img.shields.io/badge/Coolify-0F172A?style=for-the-badge" />
 </a>
 
-<a href="https://github.com/louislam/uptime-kuma">
+<a href="https://www.portainer.io/">
+<img src="https://img.shields.io/badge/Portainer-13BEF9?style=for-the-badge&logo=portainer&logoColor=white" />
+</a>
+
+<a href="https://cyberpanel.net/">
+<img src="https://img.shields.io/badge/CyberPanel-2C2C2C?style=for-the-badge" />
+</a>
+
+<a href="https://webuzo.com/">
+<img src="https://img.shields.io/badge/Webuzo-1F6FEB?style=for-the-badge" />
+</a>
+
+<a href="https://openpanel.com/">
+<img src="https://img.shields.io/badge/OpenPanel-111111?style=for-the-badge" />
+</a>
+
+<a href="https://www.1uptime.com/uptime-kuma">
 <img src="https://img.shields.io/badge/Uptime%20Kuma-5CDD8B?style=for-the-badge&logo=uptimekuma&logoColor=black" />
 </a>
 
-</div>
+<a href="https://en.wikipedia.org/wiki/Intelligent_Platform_Management_Interface">
+<img src="https://img.shields.io/badge/IPMI-666666?style=for-the-badge" />
+</a>
 
----
+<a href="https://www.dell.com/support/kbdoc/en-us/000132364/what-is-idrac">
+<img src="https://img.shields.io/badge/iDRAC-007DB8?style=for-the-badge" />
+</a>
+
+</div>
 
 # Current Focus
 
